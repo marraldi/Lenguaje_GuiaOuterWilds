@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contacto</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/styles.css">
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+        <!--*******
+        LOGO Y NAV
+        ********-->
+        <header class="estiloHeader">
+            <img src="img/ojoUniverso.png" alt="logoNavOuterWilds" id="logo">
+            <nav>                
+                <a class="posElementoNav" href="index.html">Inicio</a>
+                <a class="posElementoNav" href="contacto.html">Contacto</a>
+            </nav>
+        </header>
+        
+        <main>
+            <!--*******
+            FORMULARIO DE CONTACTO
+            ********-->
+            <div class="cuadroNegroLetraNaranja margenesFormulario">
+                <h2>Formulario de Contacto</h2>
+                <p>Completa este formulario para ponerte en contacto con nosotros y ayudarnos a mejorar nuestra web</p>
+                
+                <form action="" method="POST" class="cuerpoForm">
+                    
+                    <!-- 3 inputs text -->
+                    <div class="cuadrosForm">
+                        <label class="" >Nombre completo:</label>
+                        <input type="text" name="nombre" placeholder="Escribe tu nombre" required>
+                    </div>
+                    
+                    <div class="cuadrosForm">
+                        <label >Primer Apellido:</label>
+                        <input type="text" name="primer apellido" placeholder="Primer Apellido" required>
+                    </div>
+                    
+                    <div class="cuadrosForm">
+                        <label>Segundo Apellido</label>
+                        <input type="text" name="segundo apellido" placeholder="Segundo Apellido">
+                    </div>
+                    
+                    <!-- Email -->
+                    <div class="cuadrosForm">
+                        <label>Correo electrónico:</label>
+                        <input type="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                    
+                    <!-- Teléfono -->
+                    <div class="cuadrosForm">
+                        <label>Teléfono:</label>
+                        <input type="tel" name="telefono" placeholder="+34 600 000 000">
+                    </div>
+                    
+                    <!-- Lista de selección única -->
+                    <div class="cuadrosForm">
+                        <label>Calificanos</label>
+                        <select name="calificacion" required>
+                            <option value="">¿Qué nota nos pondrías?</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            
+                        </select>
+                    </div>
+                    
+
+                    <!-- Lista de selección múltiple con checkboxes -->
+                    <div class="cuadrosForm">
+                        <label>¿Qué aspectos de la web cambiarías (Selecciona uno o varios)</label>
+                        <div class="cuadrosMultiple">
+                            <div>
+                                <input type="checkbox" id="navegabilidad" name="mejoras" value="navegabilidad">
+                                <label for="navegabilidad">Navegabilidad</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="legibilidad" name="mejoras" value="legibilidad">
+                                <label for="legibilidad">Legibilidad</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="aspecto" name="mejoras" value="aspecto">
+                                <label for="aspecto">Aspecto</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="interactividad" name="mejoras" value="interactividad">
+                                <label for="interactividad">Interactividad</label>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    <!-- Textarea -->
+                    <div class="cuadrosForm">
+                        <label>Tu mensaje o consulta:</label>
+                        <textarea name="mensaje" rows="5" placeholder="Escribe aquí sobre algún aspecto pasado por alto en el formulario..." required></textarea>
+                    </div>
+                    
+                    <!-- Botón de envío -->
+                    <div id="botonEnvio">
+                        <button type="submit">Enviar formulario</button>
+                    </div>
+                    
+                </form>
+            </div>
+
+            <!--*******
+            FOOTER
+            ********-->
+            <footer>
+                <a class="footerLink" href="">RSS</a>
+                <span class="separador">||</span>
+                <a class="footerLink" href="">Copyright © 2026 Javier Jimenez Magaldi</a>
+                <span class="separador">||</span>
+                <a class="footerLink" href="">Política de Privacidad - Términos de Uso - Cookies</a>
+            </footer>
+        </main>
+    </body>
+</html>

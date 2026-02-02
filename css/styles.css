@@ -1,0 +1,504 @@
+:root{
+    --negro: #0b0f14;
+    --blanco: #e6f1f3;
+    --verde: #2F8A6D;
+    --naranja: #e07a2d;
+
+}
+
+* {	
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+    font-family:"Roboto Slab", serif;
+}
+
+.bordeRojo{
+    border: 2px solid red;
+}
+
+
+.flexear{
+    display: flex;   
+     
+}
+
+
+
+/* HEADER */
+
+
+
+/* LOGO Y NAV */
+
+#logo{
+    width: auto;
+    height: 12vh;
+    padding: 10px;
+
+}
+.estiloHeader{
+    justify-content: center;
+    align-items: center;
+    background-color: var(--negro);
+    border-bottom: 1vh solid var(--naranja);
+    position: sticky;
+    top: 0;
+    display: flex;
+    
+}
+.posElementoNav{
+    padding: 12px;
+    color: var(--naranja);
+    text-decoration:none;
+    font-size: 20px;
+}
+
+.posElementoNav:hover{
+    text-decoration:underline;
+    color: var(--verde);
+}
+
+
+/* MAIN */
+
+
+
+/* HERO */
+
+.heroImage{
+    background-image:url(../img/hero.jpg);
+    background-repeat: no-repeat;
+    height: 110vh;
+    width: 100%;
+    background-size:cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    aspect-ratio: 16 / 9;
+
+}
+
+.botonHero{
+    background-color: transparent;
+    border: transparent;
+    color: var(--blanco);
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.botonHero:hover{
+    color: var(--verde);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.heroText{
+    color: var(--blanco);
+}
+
+.heroText h1{
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 60px;
+}
+.heroText h3{
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 30px;
+}
+/* DIV CUADROS MITAD INFERIOR WEB*/
+
+.cuadrosMitadInferior{
+    border-top: 1vh solid var(--naranja);
+    display: flex;
+}
+
+/* GUIA ESCRITA Y WALKTHROUGH */
+.cuadroNegroLetraNaranja{
+    background-color: var(--negro);
+    color: var(--blanco);
+    
+}
+
+#cuadroGuiaWalk{   
+    width: 70%; 
+    padding: 10vh; 
+    font-size: 25px;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+}
+
+#cuadroGuiaWalk h2{
+    line-height: 1.1;
+    
+}
+
+#cuadroGuiaWalk section{
+    border-top: 1vh solid var(--blanco);
+    border-radius: 5px;
+    padding-top: 2vh;
+    order: 1;
+}
+
+#cuadroGuiaWalk section h2{
+    color: var(--naranja);
+}
+
+#cuadroGuiaWalk section h3{
+    color: var(--verde);
+}
+
+#iframeYoutube {
+    width: 100%;
+    /*Con esto consigo que al pulsar el botton aparezca el cuadro de youtube mas abajo y este bien centrado*/
+    scroll-margin-top: 20vh;
+    order: 2;
+}
+
+#iframeYoutube iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    
+}
+
+/* AUDIO Y LISTA */
+
+#cuadroListaMapa{
+    width: 30%;
+    padding: 2rem;
+    
+}
+
+
+#lista{
+    list-style-type: none;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 0.6rem solid var(--naranja);
+    border-radius: 5px    
+
+}
+.centrarAudio{
+    display: flex;
+    margin: 20px;
+    justify-content: center;
+}
+
+aside section iframe{
+    width: 100%;
+    margin-top: 5rem;
+}
+
+/*GALERIA*/
+
+#galeria{
+    
+    background-color: var(--negro);
+    color: var(--blanco); 
+    border-top: 1vh solid var(--naranja);
+    border-bottom: 2vh solid var(--negro);
+    text-align: center;
+    display: flex;
+}
+
+
+
+#galeria img{
+    /*No se si leeras esto Sara pero yo te pregunto. ¿Porque hasta que no defines el ancho de las immagenes se van hasta el fondo de la pantalla y no se limitan a ocupar el 100% sde la pantalla?*/
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    /*He tenido que cambiar el tamaño de la primera imagen porque era mucho mas grande y no se portaba como esperaba*/
+}
+
+/*FOOTER*/
+footer{
+    display: flex;    
+    background-color: var(--naranja);
+    justify-content: center;   
+    align-items: center;
+    height: 4vh;    
+    position: sticky;
+    bottom: 0;
+    
+}
+
+.footerLink{
+    color: var(--negro);
+    text-decoration: none;
+}
+
+.footerLink:hover{
+    text-decoration: underline;
+    color: var(--verde);
+}
+
+.separador{
+    margin: 0 10px;
+}
+
+
+/*AJUSTE FOTO HERO*/
+@media (max-width:1060px) {
+    .heroImage{
+        background-image:url(../img/heroTablet1a1.jpg);
+    }
+
+}
+
+/*////////*/
+/* TABLET */
+/*////////*/
+@media (max-width:900px) {
+    #iframeYoutube{
+        width: 50%;      
+        float: right;
+        margin: 25px 0 20px 20px;
+        border: 3px solid var(--naranja);
+        
+    }
+    
+
+    .cuadrosMitadInferior{
+        /*para que se coloquen uno encima de otro*/
+        flex-direction:column;
+        
+    }
+    #cuadroGuiaWalk{   
+        width: 100%;
+        font-size: 20px;
+        border-bottom: 1vh solid var(--naranja);
+        display: block;        
+        
+    }
+    #cuadroListaMapa{
+        width: 100%; 
+        
+    }
+
+    #cuadroListaMapa section{
+        text-align: center;
+        
+    }
+
+    #lista{
+        width: 40%;
+        margin-left: 30%;
+    }
+
+    #galeria{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #galeria figure{
+        width: 50%;
+        margin-top: 2vh;
+    }
+    footer{
+        position: relative;
+        height: 20vh;
+        flex-direction: column;
+    }
+
+    .separador{
+        /*asi elimino los separadores*/
+        display: none;
+    }
+    
+
+}
+
+/*AJUSTE FOTO HERO*/
+@media (max-width:640px) {
+    .heroImage{
+        background-image:url(../img/heroMovil2a3.jpg);
+    }
+
+}
+
+/*///////*/
+/* MÓVIL */
+/*///////*/
+@media (max-width:600px) {
+    .heroImage{
+        flex-direction: column;
+    }
+
+    .botonHero{
+        font-size: 20px;
+        margin-top: 1vh;
+    }
+
+    .botonHero:hover{
+        font-size: 20px;
+    }
+
+    #iframeYoutube{
+        width: 100%;      
+        float:none;
+        margin: 0;
+        border: none;
+        order: 2;
+
+    }
+
+    #cuadroGuiaWalk{
+        display: flex;
+    }
+
+    #cuadroGuiaWalk section{
+        order: 1;
+    }
+
+    #cuadroListaMapa{
+        font-size: 20px;
+    }
+
+    #lista{
+        list-style-type: disc;
+        padding: 2rem;
+    }
+
+    /* PREGUNTAR no se porque se ponen 2 dobles puntos en vez de uno. */
+    #lista li::marker{
+        color: var(--naranja);
+        
+    }
+
+    #galeria figure{
+        width: 100%;
+
+    }
+    
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*ESTILOS FORMULARIO*/
+
+
+
+
+
+
+
+.margenesFormulario{
+    padding: 10vh;
+    min-height: 85vh;
+    
+}
+
+.margenesFormulario h2{
+    color: var(--naranja);
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: "Zalando Sans Expanded", sans-serif;
+}
+
+.margenesFormulario p{
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: var(--blanco);
+    text-align: center;
+    
+}
+
+.cuerpoForm{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cuadrosForm{
+    margin-bottom: 25px;
+}
+
+.cuadrosForm label{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.cuadrosForm input{
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid var(--verde);
+    border-radius: 5px;
+    background-color: var(--azulOscuro);
+    color: var(--blanco);
+    font-family: 'Roboto Slab', serif;
+}
+
+.cuadrosForm select{
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid var(--verde);
+    border-radius: 5px;
+    background-color: var(--azulOscuro);
+    color: var(--blanco);
+    font-family: 'Roboto Slab', serif;
+}
+
+.cuadrosMultiple{
+    border: 2px solid var(--verde);
+    border-radius: 5px;
+    background-color: var(--azulOscuro);
+    padding: 15px;
+}
+
+.cuadrosMultiple div{
+    margin-bottom: 10px;
+}
+
+.cuadrosMultiple div input{
+    margin-right: 10px;
+    width: 18px; height: 18px;
+    cursor: pointer;
+}
+
+.cuadrosMultiple div label{
+    cursor: pointer;
+    display: inline;
+}
+
+.cuadrosForm textarea{
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid var(--verde);
+    border-radius: 5px;
+    background-color: var(--azulOscuro);
+    color: var(--blanco);
+    font-family: 'Roboto Slab', serif;
+    resize: vertical; min-height: 120px;
+}
+
+#botonEnvio button{
+    width: 100%;
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    
+}
